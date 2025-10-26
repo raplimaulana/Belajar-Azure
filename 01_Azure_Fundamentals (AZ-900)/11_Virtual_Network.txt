@@ -1,0 +1,40 @@
+### VIRTUAL NETWORK ###
+
+Virtual Network (VNet) is a logically isolation section of Azure network where you launch Azure resources.
+
+##VNet peering 
+VNet peering is when you connect multiple VNet so they act as one network.
+
+There are 2 type VNet peering:
+- Regional VNet peering 
+  When you peer two VNets from same origin.
+
+- Global VNet peering 
+  When you peer two VNets from two different origin.
+
+##Subnet 
+What is subnet?
+Subnet is a logical division of an address space.
+Subnets help you define different kind of workloads and allows you to apply virtual isolation within your network. 
+When you launch an Azure resource, you choose the subnet you want to launc within and an IP from that subnet is assigned to your resource.
+
+A subnet need Route Table so it can access.
+
+Public and private subnet describe whether a subnet is reachable from internet or not.
+Azure has no concept of private and public subnet, and its up to you to configure our subnet to have ensure they do no reach internet by ensuring they have no route via their route table to Internet Gateway.
+
+You can associate Network Security Gateways (NSG) to protect traffic entering and leaving your subnet by applying security rules that can allow or deny access based on IP address, port and protocol.
+
+Azure has special type Gateway Subnet that is used by Azure Virtual Network Gateway and that service launches specialized VM into that subnet.
+
+##Create VNet 
+Virtual networks > Add > 
+
+Subscription               : Free Trial 
+Resource group             : example
+Instance details 
+Name                       : example-vnet 
+Region                     : (US) East US 
+IP Addresses space         : 10.0.0.0/16 - 10.0.255.255 (65536 addresses)
+Subnet name                : default 
+Ubnet address range        : 10.0.0.0/24 

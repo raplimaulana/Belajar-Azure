@@ -1,0 +1,26 @@
+### NETWORK SERVICES ###
+
+• Virtual Network (VNet)
+  Logically isolated section of Azure network.
+  - Address spaces 
+  - Routes Tables 
+  - Subnets
+
+• Azure DNS 
+  Manage your own DNS.
+
+• Network Security Groups 
+  Virtual firewall at subnet or NIC level.
+
+• ExpressRoute 
+  50 Mbps - 10 Gbps connection between on-premise to VNet
+
+• Virtual WAN 
+  Centralized network to route different network connections.
+
+• Virtual Network Gateway 
+  Site-to-site VPN connection between an VNet and local networks.
+
+• Network Interfaces
+  Virtual network device to allow your VM to communicate using IP protocols.
+  

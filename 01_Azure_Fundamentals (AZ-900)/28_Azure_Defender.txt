@@ -1,0 +1,48 @@
+### AZURE DEFENDER ###
+
+Azure Defender provides advanced protection for your Azure and on-premise workloads.
+Azure Defender can be found in Azure Security Center.
+
+Azure Defender is composed of:
+- Coverage 
+  Coverage lets see rosource types that are in your subscription and eligible for protection by Azure Defender.
+
+- Security Alerts 
+  Describe details of affected resources, suggested remediation steps and in some cases an option to trigger a logic app in response.
+
+- Insights
+  Insights is a rolling pane of news, suggested reading and high priority alerts give Security Center's insight into pressing security matters that are relevant to you and your subscription.
+
+- Advanced Protection 
+  Additional security features that is driven by analytics.
+  - VM vulnarebility assessment
+  - Just-in-time VM access 
+  - Adaptive application contorl 
+  - Container image scanning 
+  - Adaptive network hardening 
+  - SQL vulnerability assessment 
+  - File integrity monitoring 
+  - Network map 
+  - IoT security
+
+Azure Defender has many plans for spesific Azure resources:
+- Azure Defender for servers 
+- Azure Defender for App Service 
+- Azure Defender for Storage 
+- Azure Defender for SQL
+- Azure Defender for Kubernetes 
+- Azure Defender for Container Registries
+- Azure Defender for Key Vault 
+- Azure Defender for Resource Manager
+- Azure Defender for DNS
+- Azure Defender for open-source relational databases
+
+*when turn on Azure Defender, all plans are activated
+
+##Network Map 
+Network map provides a graphical view with security overlays giving you recommendations and insights for hardening your network resouces.
+Using map you can see network topology of your Azure workloads, connection between your VM and subnets and capability to drill down from map into spesific resources and recommendations for those resources.
+
+##Hybrid Cloud Protection 
+Azure Defender can protect VM residing in other cloud service providers e.g. AWS and GCP via Azure Arc.
+Azure Arc is a control plane that can manage compute resources across cloud service provider, on-premise and at the edge.

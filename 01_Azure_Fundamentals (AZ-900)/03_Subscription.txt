@@ -1,0 +1,34 @@
+### SUBSCRIPTION ###
+
+Subscription is same as saying our Azure Account.
+There are four tiers of Subscription:
+• Free Subscription 
+  - Credit card required 
+  - $200 USD credits free for 30 days 
+  - Certain Azure products free for 12 months
+
+• Pay As You Go Subscription
+  - Credit card required 
+  - Charged end at the month based on consumed cloud resources
+
+• Enterprise Agreement 
+  - An enterprise and Azure agree on receive discounted price for licenses and cloud services
+
+• Student Subscription 
+  - No credit card requiered
+  - $100 USD credits for 12 months 
+  - Requires valid student email 
+
+##See What Your Access Subscription 
+Subscription > Subscription name > Your subscription > Resource Providers 
+
+##Upgrade Subscription 
+Subscription > Subscription name > Your subscription > Upgrade > Choos Plans
+
+##Create Resource Group 
+Resource Groups > Add > 
+
+Project details 
+Subscription    : Free Trial 
+Resource group  : example 
+Resource details : (US) East US 

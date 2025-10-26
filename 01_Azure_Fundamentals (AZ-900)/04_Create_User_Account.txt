@@ -1,0 +1,27 @@
+### CREATE USER ACCOUNT ###
+
+##Create Group
+Azure Active Directory > Groups > New Group > 
+
+Group type       : Security 
+Group name       : Developers 
+Goup description : Developers team 
+Azure AD roles can be assigned to the group: no
+Membership type  : Assigned
+
+##Create User 
+Azure Active Directory > Users > New user >
+
+Create user 
+Identity 
+User name       : rapli@microsoft.com 
+Name            : Rapli Maulana 
+First name      : Rapli 
+Last name       : Maulana 
+Password        : Auto-generate password 
+Groups and roles 
+Groups          : Developers 
+Roles           : Application administrator, Application developer 
+
+##Enabling MFA 
+Azure Active Directory > Users > Multi-Factor Authentication > Choose user > Enable > enable multi-factor auth

@@ -1,0 +1,5 @@
+### TCO CALCULATOR ###
+
+Estimate cost savings you can realize by migrating your workloads to Azure (no sign required).
+Generate out a detailed report and export as a PDF to send to decision maker.
+Visit azure.microsoft.com/pricing/calculator 

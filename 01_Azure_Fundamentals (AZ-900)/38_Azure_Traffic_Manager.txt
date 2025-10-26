@@ -1,0 +1,8 @@
+### AZURE TRAFFIC MANAGE ###
+
+Azure Traffic Manager operates at DNS layer to quickly and efficiently direct incoming DNS requests based on routing method of your choice.
+
+Advanced Use Azure Traffic Manager:
+- Route traffic to server geographically near by to reduce latency 
+- Fail-over to redundant systems in-case primary systems become unhealthy 
+- Route to random VM to simulate A/B testing 

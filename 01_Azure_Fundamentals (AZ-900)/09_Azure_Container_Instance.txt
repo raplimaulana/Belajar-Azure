@@ -1,0 +1,85 @@
+### AZURE CONTAINER INSTANCE ###
+
+Azure Container Instance (ACI) allows you to launch containers without need to worry about configuring or managing underlying VM.
+Package, deploy and manage cloud applications using container (Docker as a Service).
+
+Containers can be provisioned within seconds where VM can take several minutes.
+Containers are billed per second where VM are billed pe hour (greater saving).
+Containers have granular and custom sizing of vCPU, memory and GPU, where VM size are predetermined.
+ACI can deploy both Windows and Linux containers.
+You can persist storage with Azure Files for your ACI containers.
+ACI are accessed via a fully qualified domain name (FQDN) e.g. customlabel.azureregion.azurecontainer.io.
+
+Azure provides Quickstart image to launching example applications, but you can also source container from:
+- Quickstart images 
+- Azure Container Registry 
+- Docker Hub or other registry 
+- Private Hosted Container Registry 
+
+##Containers Group
+Container Groups are collection of containers that get scheduled on same host machine.
+The containers in container group share:
+- Lifecycle 
+- Resources 
+- Local network 
+- Storage volumes 
+
+*multi container groups currently support only linux containers
+
+There are two ways to deploy a multi container:
+- Resource Manager Template (ARM template)
+  When you need to deploy additional Azure service resources.
+
+- YAML file 
+  When your deployment includes only container instances.
+
+##Container Restart Policies 
+Container Restart Policies specifies what a container should do when their process has completed.
+Azure Container Instance has 3 restart policiy options:
+- Always (default)
+  Containers are always restarted.
+  Suited for long running task.
+  e.g. web server.
+
+- Never 
+  Container run one time only.
+  Suited for one off task.
+  e.g. background jobs. 
+
+- OnFailure 
+  Container that encounter an error.
+
+##Container Environment Variables 
+Environment variables (Env Vars) allows you to pass configuration details to your containers.
+Environment variables can be set via Azure Portal, CLI or PowerShell.
+
+By default environment variables are store in plaintext.
+If you need to secure your environment variables, you can use flag --secure-environment-variables.
+
+##Container Persistent Storage 
+Azure Containers are stateless by default.
+When container crashes or stops, all state is loss.
+To persist state, you need to mount an external volume.
+
+You can mount following external volumes:
+- Azure Files (file share)
+- Secret volume 
+- Empty directory 
+- Cloud git repo
+
+*to mount a file volume, you need do this via PowerShell or CLI and specify the details to mount the drive
+
+##Create Azure Container Instance 
+Container instance > Containers > Add >
+
+Project details 
+Subscription               : azure subscription 1 
+Resource groups            : (new) banana
+Container Details
+Name                       : banana 
+Region                     : Central US 
+Image source               : Quickstart images 
+image                      : mcr.microsoft.com/azuredocs/aci-helloworld:latest (Linux)
+Size                       : 1 vcpu, 1.5 GiB memory, 0 gpus
+Networking type            : Public 
+Restart Policy             : On failure 

@@ -1,0 +1,54 @@
+### AZURE APPLICATION GATEWAY ###
+
+Azure Application Gateway is application-level routing and load balancing service.
+Application Gateway operates on OSI Layer 7.
+
+Using Azure Application Gateway:
+1. Setup Frontends 
+   - Private IP will create Internal Load Balancer
+   - Public IP will create External Load Balancer 
+
+2. Setup Routing rules 
+   - Listener 
+     List to incoming traffic and passes it to rules.
+     Define spesific port and IP address for traffic that uses a specified protocol.
+
+     There are two type listener:
+     - Basic 
+       Forward all request for any domain to backend pools.
+    
+     - Multi-site 
+       Forward request to different backend pools based on host header and host name.
+ 
+   - Rules 
+     Say who should we pass data to.
+
+   - Backend targets 
+     Choose where a route should go either Backend Pool or Redirection.
+    
+   - HTTP/S settings 
+     Say who we handled HTTP request.
+     - Backend Port 
+       Port where backend server listen to incoming traffic.
+    
+     - Cookie-based affinity 
+       Use cookies to keep a user session on same server.
+
+     - Connection draining 
+       Gracefully remove backend pool members during planned service updates.
+
+     - Request timeout 
+       Number of seconds that application gateway will wait to receive a respond from backend pool before it return a "connection timed out" error message.
+
+     - Overide hostname 
+       Multi-tenant services like App Services or API management rely on specific host header or SNI extension to resolve to the correct endpoint.
+       Change these settings to overwrite incoming HTTP host header.
+
+3. Setup Backend pools 
+   Backend pool is a collection of resources to which your application gateway can send traffic.
+   A backend pool contains:
+   - VM 
+   - VM scale sets 
+   - IP address 
+   - Domain names
+   - App Service 

@@ -1,0 +1,31 @@
+### AZURE DDOS PROTECTION ###
+
+Distributed Denial of Service (DDoS) Attack is a malicious to disrupt normal traffic by flooding a website with large amounts of fake traffic.
+
+Most frequent types of DDoS attack:
+- Volumetric attacks 
+  - Volume-based attacks that flood network with legitimate looking traffic 
+  - Exhaust available bandwith 
+  - Legitimate uses cannot access website 
+  - Measured in Bits per second (pps)
+
+- Protocol attacks 
+  - Exhasusting server resources with false protocol request that exploit weakness (UDP and TCP flooding on Layer 3 and Layer 4)
+  - Measured in packages per second (psp)
+
+- Application layer attacks 
+  - Attacks that occurs at application layer (Layer 7)
+  - HTTP floods, SQL injection, cross-site scripting (XSS), parameter tampering, sowloris attacks 
+  - WAF are used as means of protection 
+
+Azure offer two tiers of DDoS protection:
+• DDoS Protection Basic 
+  - Free 
+  - Already turned on protect Azure's global network
+
+• DDoS Protection Standard 
+  - Starting at $2.994/month
+  - Metrics, alerts, reporting 
+  - DDoS expert support 
+  - Application and cost protectionn SLA 
+  

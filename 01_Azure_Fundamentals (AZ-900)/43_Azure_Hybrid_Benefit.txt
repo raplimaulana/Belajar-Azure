@@ -1,0 +1,6 @@
+### AZURE HYBRID BENEFIT ###
+
+Many customer have invested in Windows Server licenses and would like to repurpose this investment on Azure.
+Azure Hybrid Use Benefit (HUB) give customers the right to use these licenses for VM in Azure e.g. Windows Server and SQL Server.
+HUB can be turn on and turn off anytime for existing VM.
+HUB can be applied at deployment time for new VM.

@@ -1,0 +1,14 @@
+### AZURE CLI ###
+
+Command Line Interface (CLI) processes commands to a computer program in form of lines of text.
+OS implement a CLI in shell o terminal.
+
+Azure CLI can be installed on Windows, Mac or Linux.
+Once you installed you can type "az" followed by other commands to create, update, delete, view and manage Azure resources.
+
+For example:
+# Create a resource group
+az group create --name MyResourceGroup --location "East US"
+
+# List all VMs in a group
+az vm list --resource-group MyResourceGroup --output table

@@ -1,0 +1,5 @@
+### AZURE FILE SYNC ###
+
+Azure File Sync is a service that allows you to cache Azure File shares on an on-premises Windows Server or cloud VM.
+You can use any protocol that's available on Windows Server to access your data locally, including SMB, NFS and FTPS.
+You can have as many caches as you need across the world.

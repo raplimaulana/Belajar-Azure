@@ -1,0 +1,24 @@
+### AZURE VIRTUAL DESKTOP ###
+
+Azure Virtual Dekstop is a desktop and app virtualization service that runs on cloud.
+Azure Virtual Desktop works across devices like WIndows, Mac, iOS, Android and Linux with apps that you can use to access remote desktop and apps.
+
+Use Azure Virtual Desktop for specific needs like when security is a concern because all data is saved on the server and cannot be left on the device of a user.
+
+Azure Virtual Desktop advantages:
+- Enable secure and productive work on any device 
+  Azure Virtual Desktop provides full Windows 10 and Windows Server desktop and application virtualization on any personal device.
+  Seamless integration with Microsoft 365 Apps for enterprise and Microsoft Teams.
+
+- Reduce cost of licensing and infrastructure 
+  Use eligible Windows or Microsoft 365 license to access Windows Virtual Desktop and pay only for what you use.
+
+- Protect against outages to stay productive 
+  Help keep your team running during outages by leveraging built-in Azure Site Recovery and Azure Backups technologies.
+
+- Simplify IT management 
+  Windows Virtual Desktop manages virtual desktop infrastructure for you, so you can focus on user, apps and OS images instead of hardware and maintainance.
+
+- Keep application and user data secure 
+  Easily apply the right access controls to users and devices with Azure Virtual Desktop Conditional Case.
+  

@@ -1,0 +1,10 @@
+### RESOURCE LOCK ###
+
+As an admin you may need to lock a subscription, resource group or resource to prevent other user from accidentally deleting or modifying critical resources.
+
+In Azure portal you can set following lock levels:
+• CanNotDelete 
+  Authorized user can still read and modify a resource, but they can't delete the resource.
+
+• ReadOnly
+  Authorized user can read a resource, but they can't delete or update the resource. 

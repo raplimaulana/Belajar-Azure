@@ -1,0 +1,12 @@
+### PRIVATE LINKS ###
+
+Azure Private links allows you to establish secure connections between Azure resources so traffic remains within the Azure Network.
+
+• Private Link Endpoint 
+  An network interface that connects you privately and securly to a service powered by Azure Private Link.
+  Private Link Endpoint use a private IP address from your VNet.
+
+• Private Link Service 
+  Allows you to connect your own workload to private link.
+  You need Azure Standard Load Balancer and associate it with link service.
+  

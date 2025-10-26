@@ -1,0 +1,13 @@
+### EXPRESSROUTE ###
+
+Azure ExpressRoute create private connection between Azure datacenters and infrastructure on your on-premise or in colocation environment.
+ExpressRoute connections don't go over public internet and as a result can offer more reliability, faster speeds, consistent latency and higher security.
+
+Connectivity can be from an:
+- Any-to-any (IP VPN) network 
+- Point-to-point ethernet network 
+- Virtual cross-connection 
+
+##ExpressRoute Direct
+ExpressRoute Direct allows you to greater bandwidth connections from 50 Mbps to 10 Gbps.
+Ideal for hybrid solution with massive amounts of data or where latency matters.

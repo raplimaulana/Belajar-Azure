@@ -1,0 +1,7 @@
+### AZURE MARKETPLACE ###
+
+Azure Marketplace are apps and services made available by third-party publisher to quickly get started.
+The available apps and services can be free, free trial, pay as you go or bring your own licens.
+
+##Access Azure Marketplace
+Marketplace > Choose Apps or Services 

@@ -1,0 +1,11 @@
+### AZURE SERVICE HEALTH ###
+
+Azure Service Health give information about current upcoming issues such as service impacting events, planned maintenance and other changes that may effect you availability.
+• Azure Status 
+  Informs you of service outages in Azure.
+
+• Azure Service Health 
+  A personalized view of health of Azure services and region you're using.
+
+• Azure Resource Health 
+  Information about health of your individual cloud resources e.g. VM 

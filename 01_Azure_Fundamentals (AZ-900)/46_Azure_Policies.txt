@@ -1,0 +1,19 @@
+### AZURE POLICIES ###
+
+Azure Policy enforce organizational standards and to assess compliance at-scale.
+Policies do not restirct access, they only observe for compliance.
+Azure has built-in policies that you can used right away.
+
+• Policy Definition
+  Policy definition is a JSON file used to describe business rules to control access to resources.
+
+• Policy Assignment
+  Scope policy can effect.
+  Assigned to user, resource group or management group.
+
+• Policy Parameter 
+  Value you can pass into your policy definition so your policies are more flexible for re-use.
+
+• Initiative Definition 
+  Initiative definition is a collection of policy definitions that you can assign.
+  e.g: a group of policies to enforce PCI-DSS compliance. 

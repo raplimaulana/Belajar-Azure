@@ -1,0 +1,11 @@
+### AZURE CLOUD SHELL ###
+
+Azure Cloud Shell is an interactive, authenticated, browser-accessible shell for managing Azure resources.
+It provides flexibility of choosing shell experience that best suits the way you work either Bash or PowerShell.
+
+##Access Cloud Shell 
+1. Access Cloud Shell 
+   Cloud Shell > Choose Bash > Choose Subscription > Create storage
+
+2. Verify your subscription
+   Subscription > Subscription name > Your subscription > Resource Providers > Make sure "Microsoft.CloudShell = Registered"

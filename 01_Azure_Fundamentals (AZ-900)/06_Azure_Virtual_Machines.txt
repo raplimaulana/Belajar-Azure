@@ -1,0 +1,200 @@
+### AZURE VIRTUAL MACHINE ###
+
+Azure Virtual Machine (VM) is a highly configurable server.
+Virtualization let you run a server without having to buy and maintain the physical hardware that runs it.
+
+VM still require maintenance such as applying OS system patches and installing and configuring packages.
+Current limit on a per subscription is 20 VM per region.
+Azure VM are billed at an hourly rate.
+You can attach multiple manage disk to your Azure VM.
+A single instance VM has an availability of 99.9% (when all storage disks are premium).
+Two instances deployed in available set will give you 99.95% availability.
+
+When you launch an Azure Virtual Machine, other component will be either created or associated to your VM:
+1. Virtual Network (VNet)
+   The network where your VM will reside.
+
+2. Network Security Group (NSG)
+   Attached to NIC, virtual firewall with rules around port and protocol.
+
+3. Network Interface (NIC)
+   A device that handle IP protocol and network communication.
+
+4. Virtual Machine Instance 
+   The actual running server.
+
+5. Public IP Address 
+   The address that you will use publicly access your VM.
+
+When lunch a VM you need to choose an image which has a specific OS.
+Microsoft works closely with partners to ensure the images available are updated and optimized for an Azure runtime.
+Most of these images can be found in Azure Marketplace.
+You can bring your own linux by creating a Linux Virtual Hard Disk (VHD).
+Hyper-V Virtual Hard Disk (VHDX) format isn't supported in Azure, only fixed VHD. 
+
+##Azure Scale Set
+A Scale Set is a group of identical VM (same images and sizes).
+Create scallin policies to automatically add or remove based on host metrics.
+Create healthcheck and set a repair policy to replace unhealthy instances.
+Associate a load balancer to distribute VM across AZ.
+You can scale to 100 or even 1000 VM using Scale Set.
+
+#Load balancer 
+A load balancer can be associated with a Scale Set.
+This will allow you to:
+- Evenly distribute your VM across multiple AZ to make your application highly available
+- Use load balancer probe checks for more robust healthcheck
+
+You have choice between 2 different load balancers:
+• Application Gateway 
+  Is an HTTP/HTTPS web traffic load balancer with URL-based routing, SSL termination, session persistence and WAF.
+
+• Azure Load Balancer 
+  Supports all TCP/UDP network traffic, port-forwarding and outbound flows.
+
+For Example:
+Used a load balancer    : yes 
+Load balancing options  : azure load balancer 
+Select a load balancer  : (new) TestScaleSet-lb
+Select a backend pool   : (new) bepool
+
+#Scalling Policy 
+A scalling policy determine when VM should be added or removed to meet current capacity requirements:
+• Scalling Out 
+  When a instance should be added to scale set to increase capacity.
+  e.g: When CPU threshold (%) greater than X for Y minutes, add x server.
+
+• Scale In 
+  When a instance should be removed to scale set to decrease capacity.
+  e.g: When CPU threshold (%) less than X for Y minutes, add x server.
+
+For Example:
+Scalling 
+Scalling policy              : Custom 
+Minimum number of VMs        : 1
+Maximum number of VMs        : 10 
+Scale out
+CPU threshold (%)            : 75 
+Duration in minutes          : 10 
+Number of VMs to increase by : 1 
+Scale in
+CPU threshold (%)            : 25 
+Number of VMs to decrease by : 1 
+
+After you create your scale set, you have a lot more option available to configure rule of your scalling policy.
+If you want more metric, there are 2 ways to collect more information:
+• App Insights 
+  Install a small instrumentation package in your application that monitors app and send telemetry to Azure.
+  When you want application metrics e.g page load performance, session counts.
+
+• Azure Diagnostic Extension
+  An agent that runs inside a VM instance.
+  Performance metrics to Azure change storage so you can collect more detailed information.
+  When you want more detailed host-based metrics.
+
+Other scalling policy:
+• Scale-In Policy 
+  How determine what VM is removed (deleted) to decrease capacity of scale set.
+  - Default 
+    Delete VM with highest instance ID.
+    Balanced across AZ and fault domain.
+
+  - Newest VM
+    Delete newest created VM.
+    Balanced across AZ.
+
+  - Oldest VM 
+    Delete oldest VM.
+    Balanced across AZ.
+
+• Updated Policy 
+  Determine how VM instances are brought up-to-date with their latest scale set model.
+  - Automatic 
+    Increasing with start upgrading immediatelly in random order.
+  
+  - Manual 
+    Existing instances must be manually upgraded.
+
+  - Rolling 
+    Upgrades roll out in batches with optional pause.
+
+For Example:
+Scale-In Policy 
+Scale-in policy : Default - Balance across available ....
+Upgrade Policy 
+Upgrade mode    : Manual - Existing instance must ....
+
+#Health Monitoring 
+Health monitoring can be enabled to determine if your server is healthy and unhealthy.
+There are 2 mode of health monitoring:
+• Application health extension 
+  Ping a HTTP request to a spesific path and except a status 200.
+
+  For Example:
+  Health 
+  Monitor application health : Enabled 
+  Application health monitor : Applicatiom health extension 
+  Protocol                   : HTTP 
+  Port number                : 80 
+  Path                       : /
+
+• Load balancer probe 
+  Allow you to check based on TCP, UDP or HTTP request.
+
+  For Example:
+  Health 
+  Monitor application health : Enabled 
+  Application health monitor : Load balancer probe 
+  Load balancer health probe : (new) healthProbe3b83....
+
+Azure also have Automatic repair policiy.
+If an instance is found to be unhealthy, delete it and launch new instance.
+
+For Example:
+Automatic repair policy 
+Automatic repairs  : On 
+Grace period (min) : 30
+
+##Create Azure Virtual Machine 
+Virtual machines > Add > 
+
+Subscription               : Free Trial 
+Resource group             : example
+Instance details 
+Virtual machine name       : myVM 
+Region                     : (US) East US 
+Availabiity options        : No infrastructure redudancy required 
+Image                      : Ubuntu Server 18.04 LTS 
+Azure Spot Instance        : No 
+Size                       : Standard_B1ls - 1 vcpu, 0.5 GiB memory (CA$4.86/month)
+Administrator account
+Authentication type        : Password 
+Username                   : azureUser 
+Password                   : pass123 
+Confirm Password           : pass123 
+Inbound port rules 
+Public inbound ports       : Allow selected ports 
+Select inbound ports       : SSH (22)
+Disk options 
+OS disk type               : Premium SSD 
+Encryption type            : (Default)
+Network interface 
+Virtual network            : example-vnet 
+Subnet                     : default (10.0.0.0/24)
+Public IP                  : (new) myVM-ip 
+NIC network security group : Basic 
+Public inbound ports       : None
+Accelerated networking     : Off 
+Load Balancing 
+Place this virtual machine behind an existing load balancing solution? : No
+Azure Security Center 
+Monitoring 
+Boot diagnostic            : On 
+OS guest diagnostic        : Off 
+Diagnostic storage account : (new) examplediag721
+Identity 
+System assigned managed identity : Off 
+Auto-shutdown 
+Enable auto-shutdown             : Off 
+Backup 
+Enable backup                    : off 

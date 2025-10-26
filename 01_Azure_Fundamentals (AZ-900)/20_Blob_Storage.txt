@@ -1,0 +1,91 @@
+### BLOB STORAGE ###
+
+Blob Storage is a object storage that is optimized for storing massive amounts of unstructured data.
+Unstructured data is data that doesn't adhere to particular data model or definition, such as text or binary data.
+
+Storage Account -> Containers -> Blobs 
+
+*Storage Account = a unique namespace in Azure for your data (http://mystorageaccount.blob.core.windows.net)
+ Container       = similiar to folder in file system 
+ Blobs           = The actual data being stored 
+
+Azure Blob Storage supports 3 type of blobs:
+- Block blobs 
+  Store text and binary data.
+  Made up of blocks data that can be managed individually.
+  Store up to about 4.75 TiB of data.
+
+- Append blobs 
+  Optimized for append operations.
+  Ideal for scenarios such as logging data from VM.
+
+- Page blobs 
+  Store random access file up to 8 TB in size.
+  Store Virtual Hard Drive (VHD) files and serve as disks for Azure VM. 
+
+##AZCopy 
+AZCopy is command line utility that you can use to copy blobs or files to or from storage account.
+
+Step to activate AZCopy:
+1. Download executable file 
+
+2. You will need to have level of authorization via attached roles 
+   - To Download
+     - Storage Blob Data Reader 
+   
+   -To Upload 
+     - Storage Blob Data Contributor  
+     - Storage Blob Data Owner
+
+3. You gain access access either via Azure Active Directory (AD) or Shared Active Signature (SAS)
+   azcopy login 
+
+4. Use copy command 
+  - To download 
+    azcopy copy 'https://enterprise.blob.core.windows.net/mycontainer/jodri.txt' 'D:\home\rapli.aji\jodri.txt'
+
+  - To upload 
+    azcopy copy 'D:\home\rapli.aji\jodri.txt' 'https://enterprise.blob.core.windows.net/mycontainer/jodri.txt'
+
+##Create Blob Storage 
+1. Create Blob Storage via Storage Account 
+   Storage accounts > Add > 
+
+   Subscription               : Free Trial 
+   Resource group             : example
+   Instance details 
+   Name                       : exampleblobstorage
+   Location                   : (US) East US 
+   Performance                : Standard 
+   Account kind               : BlobStorage 
+   Replication                : Read-access geo-redundant storage (RA-GRS)
+   Acces tier (default)       : Hot
+   Network connectivity 
+   Connectivity method        : Public endpoint (all networks)
+   Security 
+   Secure transfer required   : Enabled 
+   Data protection            
+   Blob soft delete           : Disabled 
+   File share soft delete     : Disabled 
+   Versioning                 : Disabed 
+   Data Lake Storage Gen2 
+   Hierarchical namespace     : Disabled 
+   NFS v3                     : Disabled 
+
+2. Create Containers 
+   Storage accounts > Your storage account > Add Container > 
+
+   Name                : startrek 
+   Public access level : Private(no anonymous access)
+
+3. Upload file 
+   Storage accounts > Your storage account > Your Container > Upload > Choose file from your local laptop > 
+
+   Upload blob 
+   Files               : "data.jpg"
+   Advanced 
+   Authentication type : Azure AD user account 
+   Block type          : Block blob
+   Upload .vhd files as page blobs (recommended) : true 
+   Block size          : 4 MB 
+   Acces tier          : Hot (Inferred)

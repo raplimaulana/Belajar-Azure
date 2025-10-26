@@ -1,0 +1,10 @@
+### VIRTUAL NETWORK GATEWAYS ###
+
+What is Virtual Private Network (VPN)?
+A VPN extends a private network accross a public network and enable user to send and receive data accross shared or public network as if their computing device were directly connected to private network.
+
+What is Virtual Network Gateway?
+A Virtual Network Gateway is software VPN device for your Azure Virtual Network.
+When you deploy a Virtual Network Gateway, it will deploy two or specialized VM in specific subnet you need to create called a "gateway subnet".
+These deployed VM contain routing tables and run specific gateway services.
+You will choose a Gateway type and that will determine if its a VPN Gateway or ExpressRoute Gateway.

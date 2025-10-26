@@ -1,0 +1,130 @@
+### AZURE STORAGE ACCOUNTS ###
+
+Contains all of your Azure Storage data objects like blobs, files, queues, tables and disks.
+
+*storage type and accound kind means the same thing
+
+Storage account vary with the following features:
+• Supported Services (what can I put in this storage?)
+  Blob, file, queue, table, disk and data lake gen2.
+
+• Performance Tiers (how fast will my read and writes be?)
+  - Standard
+    - Stored on HDD
+    - Varied performance based on acces tier (hot, cool, archive)
+    - use case: backup and DRC, media content and bulk data processing
+
+  - Premium
+    - Store on SSD 
+    - Optimize for low-latency 
+    - Higher throughput 
+    - Use case: interative workloads, analytics, data tranformation, AI and ML 
+
+• Access Tiers (how often do I need quick access to files?)
+  - Hot
+    - Data that's accessed frequently 
+    - Higher storage cost, lowest access cost 
+    
+  - Cool
+    - Data that's infrequently access and stored for at least 30 days 
+    - Lower storage cost, higher access cost
+
+  - Archive
+    - Data that's rarely accessed and stored for at least 180 days 
+    - Lowest storage cost, highest access cost 
+
+  *when blob is uploaded or moved to another tier, it's charged at new tier's rate immediately upon tier change
+   changing tiers happens instanly with the exception from moving out of archive 
+   when moving a blob out of archive into another tier, it can take several hour (rehydrating)
+
+   when moving from hot tier, this operation is billed as a read from source tier 
+   where read operation (per 10.000) and data retrieval (per GB) charges of source tier apply 
+
+   when moving from cooler tier, this operation is billed as a write to destination tier 
+   where write operation (per 10.000) and data retrieval (per GB) charges of destination tier apply 
+
+   Early deletion charges for any blob move out the cool or archive tier may apply as well
+   Any blob that is moved into cool tier (GPv2 account only) is subject to a cool early deletion period of 30 days
+   Any blob that is moved into archive tier is subject to a archive early deletion period of 180 days
+
+• Replication (How many redundant copies should be made and where?)
+  Replication store multiple copies of your data so that is protected from planned events, transient hardware failure, network or power outages and massive natural disaster.
+  - Primary Region Redundancy (DRC and failovers)              
+    Data is replicated 3 times in primary region.
+
+    - Locally Redundant Storage (LRS)
+      Copies data synchronously in primary region.
+      99.999999999% durability (11 nines).
+      Cheapest option.
+      
+    - Zone Redundant Storage (ZRS)
+      Copies data synchronously across 3 AZ in primary region.
+      99.9999999999% durability (12 nines).
+ 
+  - Secondary Region Redundancy (DRC and failover)
+    Replicate to a secondary region in case of primary regional disaster.
+    Secondary region is determined based on your primary's pair region.
+    Secondary region isn't available for read or write acces (except in event failover).
+
+    - Geo Redundant Storage (GRS)
+      Copies data synchronously in primary region.
+      Copies data asynchronously to another region
+      99.99999999999999% durability (16 nines).
+      
+    - Geo Zone Redundant Storage (GZRS)
+      Copies data synchronously across 3 AZ in physical region.
+      Copies data asynchronously to another region
+      99.99999999999999% durability (16 nines).
+
+  - Secondary Region Redudancy with Read Access  
+    Data is replicated synchronously to primary region.
+    Your data wil be 'in-sync' with your primary and you'll have access read access.
+
+    - Read Access Geo Redundant Storage (RA-GRS)
+      Copies data synchronously in primary region.
+      Copies data asynchronously to another region
+      99.99999999999999% durability (16 nines).
+
+    - Read Access Geo Zone Redundant Storage (RA-GZRS)
+      Copies data synchronously across 3 AZ in physical region.
+      Copies data asynchronously to another region
+      99.99999999999999% durability (16 nines).
+      
+• Deployment Model (who should deploy the supported service?)
+  Resource manager, classic.
+
+Azure storage offers several type of storage accounts:
+- General-purpose v1 (legacy)
+  - Service: blob, file, queue, table, disk 
+  - Performance Tiers: standard, premium 
+  - Access Tiers: 
+  - Replication: LRS, GRS, RA-GRS 
+  - Deployment Model: Resource Manager Classic
+
+- General-purpose v2 
+  - Service: blob, file, queue, table, disk, data lake gen 2 
+  - Performance Tiers: standard, premium 
+  - Access Tiers: hot, cool, archive
+  - Replication: LRS, GRS, RA-GRS, ZRS, GZRS, RA-GZRS 
+  - Deployment Model: Resource Manager
+
+- BlobStorage (legacy)
+  - Service: blob (block, append) 
+  - Performance Tiers: standard
+  - Access Tiers: hot, cool, archive
+  - Replication: LRS, GRS, RA-GRS
+  - Deployment Model: Resource Manager
+
+- BlockBlobStorage 
+  - Service: blob (block, append)
+  - Performance Tiers: premium 
+  - Access Tiers: 
+  - Replication: LRS, ZRS
+  - Deployment Model: Resource Manager
+  
+- FileStorage 
+  - Service: file
+  - Performance Tiers: premium 
+  - Access Tiers: 
+  - Replication: LRS, ZRS 
+  - Deployment Model: Resource Manager

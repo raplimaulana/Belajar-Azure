@@ -1,0 +1,28 @@
+### AVAILABILITY ZONE ###
+
+Availability Zone (AZ) is a physical location made up of one or more datacenter.
+Datacenter is a secured building that contains hundreds of thousands computer.
+A region generally contain 3 AZ.
+Data center within a region will be isolated from each other, but they will be close enough to provide low-latency.
+It's common practice to run workloads in at least 3 AZ to ensure services remain available in case one or two datacenters fail (High Availability).
+
+Not every region has support for AZ, those region are known as 'Alternate' or 'Other'.
+Recommended region are suppose to have at least 3 AZ.
+
+*If your region has multiple AZ, you choose a number. 
+ Choosing number 2 means AZ-2, not that you have chosen a quantity of 2 AZ.
+
+An AZ in Azure region is combination of a fault domain and update domain:
+• Fault Domain 
+  A logical grouping hardware to avoid a single point of failure within AZ.
+  Group of VM that share a common power source and network switch.
+
+• Update Domain 
+  Azure may need to apply updates to underlying hardware and software.
+  Update domain ensure your resource do not go offline.
+
+• Availabiity Set 
+  A logical grouping that you can use in Azure to ensure that the VM you place in availability set are different fault/update domain to avoid downtime.
+
+*For example create VM with fault domain = 3 and update domain = 5.
+ It will deploy that to 3 rack server with 5 different VM. 

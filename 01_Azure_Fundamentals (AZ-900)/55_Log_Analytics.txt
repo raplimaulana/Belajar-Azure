@@ -1,0 +1,7 @@
+### LOG ANLYTICS ###
+
+Log Analytics is a tool in Azure portal used to edit and run log queries with data Azure Monitor Logs.
+Log Analytics use a query language called KQL.
+
+Log Analytics workspace is a unique environment for Azure Monitor log data.
+Each workspace has it's own data repository, configuration, data sources and solutions are configured to store their data in particular workspace.

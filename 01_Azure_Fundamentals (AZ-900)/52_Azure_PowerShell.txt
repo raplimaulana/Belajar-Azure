@@ -1,0 +1,11 @@
+### AZURE POWERSHELL ###
+
+Azure PowerShell is a set cmd lets for managing Azure resources directly from PowerShell command line.
+
+For example:
+# Create a resource group
+New-AzResourceGroup -Name "MyResourceGroup" -Location "EastUS"
+
+# List all VMs and then stop the first one (demonstrating object piping)
+$VMs = Get-AzVM -ResourceGroupName "MyResourceGroup"
+$VMs[0] | Stop-AzVM -Force

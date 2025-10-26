@@ -1,0 +1,219 @@
+### TECHNOLOGY OVERVIEW ###
+
+• Database Services 
+  - Azure Cosmos DB 
+    Fully managed NoSQL databases.
+    Designed for scale with guarantee of 99.999% availability.
+
+  - Azure SQL Database 
+    Fully manage MS SQL database with auto-scale, integral intelligence and robust security.
+
+  - Azure Database for MYSQL / PSQL / MariaDB 
+    Fully managed and scalable MYSQL / PSQL / MariaDB with high availability and security.
+
+  - SQL Server on VMs 
+    Host enterprise SQL Server apps in cloud.
+    Lift-and-shift MS SQL server from on-premise to Azure cloud.
+
+  - Azure Synapse Analytics (Azure SQL Data Warehouse)
+    Fully managed data warehouse with integral security at every level of scale at no extra cost.
+
+  - Azure Database Migration Service 
+    Migrates your database to cloud with no application code changes.
+
+  - Azure Cache for Redis 
+    Cache frequently used and static data to reduce data and application latency.
+
+  - Azure Table Storage 
+    Wide-column NoSQL database.
+    A NoSQL store that hosts unstructured data independent of any schema.
+
+• Application Integgration Services 
+  - Azure Notifications Hub 
+    Pub/Sub send push notification to any platform from any backend.
+
+  - Azure API Apps 
+    API Gateway quickly build and consume API in cloud.
+    Route API to Azure services.
+
+  - Azure Service Bus 
+    Reliable Cloud Messaging as a Service (MaaS) and simple hybrid integration.
+
+  - Azure Stream Analytics 
+    Serverless real-time analytics from cloud to the edge.
+
+  - Azure Logic Apps 
+    Schedule, automate, orchestration task businesses processes and workflows.
+
+  - Azure API Management 
+    Hybrid, multi-cloud management platform for API across all environments.
+    Put in front of existing API to add additional functionality.
+
+  - Azure Queue Storage 
+    Messaging queue data store for queuing and reliably messages between applications.
+
+• Developer and Mobile Tools 
+  - Azure SignalR Service 
+    Real time messaging easily add real-time web functionality to applications.
+    Think of it like the pusher for azure.
+
+  - Azure App Service 
+    Easy to use service for deploying and scalling web-application with .Net, Node.js, Java, Python and PHP.
+    Developer focus on building their web-apps and not worry about the underlying infrastructure.
+    Think of it like Heroku for Azure.
+
+  - Visual Studio (Microsoft-owned)
+    Code Editor IDE designed for creating powerfull and scalable applications of Azure.
+
+  - Xamarin (Microsoft-owned)
+    Mobile app framework that create powerfull and scalable native mobile apps with .Net and Azure.
+
+• Azure DevOps Services 
+  - Azure DevOps 
+    Plan smarter, collaborate and ship faster with a set of modern dev services.
+
+  - Azure Boards 
+    Kanban deliver value to your users faster using proven agile tools to plan, track and discuss work across your team.
+
+  - Azure Pipelines 
+    Build, test, and deploy with CI/CD that works with any language, platform and cloud.
+    Connect to Github or any provider git and deploy continuously.
+
+  - Azure Repos 
+    Get unlimitied, cloud-hosted private git repos and collaborate to build better code with pull request and advanced file management.
+
+  - Azure Test Plans 
+    Test and ship with confidence using manual and exploratory testing tools.
+
+  - Azure Artifacts 
+    Create, host and share packages with your team and add artifact to CI/CD pipelines with a single click.
+
+  - Azure DevTest Labs 
+    Fast, easy and learn dev-test environments.
+
+• Cloud-Native Networking Services 
+  - Azure DNS 
+    Provides ultra-fast DNS responses and ultra-high domain availability.
+
+  - Azure Virtual Network (VNet)
+    Logical isolated section of Azure Network for customer to launch Azure resource within.
+
+  - Azure Load Balancer 
+    OSI Layer 4 (Transport) Load Balancer 
+
+  - Azure Application Gateway 
+    OSI Layer 7 (HTTP) Load Balancer. 
+    Can apply WAF.
+
+  - Network Security Group
+    Virtual firewall ar subnet level.
+
+• Enterprise / Hybrid Networking Services 
+  - Azure Front Door 
+    Scalable and secure entry point for fast delivery of your global applications.
+
+  - Azure Express Route 
+    A connection between your on-premise to Azure cloud from 50 Mbps to 10 Gbps. 
+
+  - Virtual WAN 
+    A networking service that brings many networking, security and routing functionalities together to provide a single operational interface.
+
+  - Azure Connection 
+    A VPN connection securely connect two Azure local network via IPSec.
+
+  - Virtual Network Gateway 
+     A site-to-site VPN connection between an Azure virtual network and your local network.
+
+• IoT Services 
+  - IoT Central 
+    Connects your IoT devices to cloud 
+
+  - IoT Hub 
+    Enable highly secure and reliable communication between your IoT application and devices it manage.
+
+  - IoT Edge 
+    Fully managed service built on Azur IoT Hub.
+    It allows data processing and analysis nearest IoT devices.
+    Edge computing is when you offload compute from cloud to local computing hardware such as IoT devices, phone or home computer.
+
+  - Windows 10 IoT Core Services 
+    Cloud service subscription that provides essential services needed to commercialize a device on Windows 10 IoT Core.
+    Long-term OS support and services to manage device updates and assess device health.
+
+• Big Data and Analytics Services 
+  Big data is a term to describe massive volumes of structured/unstructured data that is so large, it is difficult to move and process using traditional database and software technique.
+
+  - Azure Synapse Analytics (formly known as SQL Data Warehouse)
+    Enterprise data warehousing and big data analytics.
+    Intended to run SQL queries against large database for things such as reporting.
+  
+  - HDInsight
+    Run open source analytics software such as Hadoop, Kafka or Spark.
+  
+  - Azure Databricks 
+    Apache spark based analytics platform optimized for Azure cloud services platform.
+    Third-party Databricks cloud services supported within Azure.
+  
+  - Data Lake Analytics 
+    On-demand analytics job service that simplifies big data.
+    A data lake is storage repository that hold a vast amount of raw data in its native format until it is needed.
+
+• AI/ML Services 
+  - Azure Machine Learning Studio (classic)
+    An older service that manage AI/ML workloads.
+    Doesn't have a pipeline and other limitations.
+    Workloads are not easily transferable to or from classic to new service.
+
+  - Azure Machine Learning Service 
+    A service for that simplifies running AI/ML related workloads allowing you to build flexible pipelines to automate workflows.
+    Use Python and R, run DL workloads such as Tensorflow.
+  
+  - Personalizer 
+    Deliver rich, personalized experiences for every user.
+  
+  - Translator 
+    Add real time, multi language text translation to you apps, website and tools.
+  
+  - Anomaly detector 
+    Detect anomalies in data to quickly identify and troubleshoot issues.
+
+  - Azure Bot Service 
+    Intelligent and serverless bot service that scales on demand.
+
+  - Form Recogniser 
+    Automate extraction of test, key/value pairs and tables from your documents.
+  
+  - Computer Vision 
+    Easily customise computer vision models for your unique use case.
+  
+  - QnA Maker 
+    Create a conversational question and answer bot from your existing content.
+  
+  - Text Analytics 
+    Extract information such as sentiment, key phrases, named entities and language from your text.
+  
+  - Content Moderator 
+    Moderate text and images to provide a safer, more positive user experience.
+  
+  - Face 
+    Detect, identify people and emoticons in images.
+  
+  - Ink Recogniser 
+    Recognise digital ink content such as handwriting, shapes and document layout.
+
+• Serverless Services 
+  - Azure Functions 
+    Run small amount of code known as serverless fucntion in your favorite language such as C#, Java, Javascript, Python and Powershell.
+  
+  - Blog Storage 
+    Serverless object storage.
+    Just upload files, don't thinks about the underlying file system and resizing.
+  
+  - Logic Apps 
+    Allow you to build serverless workflows composed of Azure Functions.
+    Building a state machine for serverless compute.
+  
+  - Event Grid 
+    Use Pub/Sub messaging system to allow you react to events and trigger other Azure cloud services such as Azure Function.
+  
+  

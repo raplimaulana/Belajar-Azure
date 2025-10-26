@@ -1,0 +1,55 @@
+### AZURE MIGRATE ###
+
+Azure Migrate offers a streamlined serviced for migration, modernization and optimization on Azure.
+It simplies pre-migration process like discovering, assessing and appropriately sizing on-premises resources for infrastructure, data and applications.
+
+With an extensible framework, Azure Migrate easily integrates with third-party tools, broadening its range of supported scenarios. 
+Here's what it offers:
+- Unified Migration Platform 
+  A centralized portal to initiate, execute and monitor your Azure migration journey.
+
+- Diverse Toolset
+  Azure Migrate provides a suite of tools for both assessment and migration.
+  It seamlessly integerates with other Azure services, tools and third party offering from Independent Software Vendors (ISVs).
+  
+  • Azure Migrate: Discovery and Assessment
+    Discover and assess on-premises servers including SQL and web apps running on VMware, Hyper-V and physical servers in preparation for migration to Azure. 
+
+  • Migration and Modernization
+    Migrate and modernize server, database and web apps and SQL server instances to azure.
+    - Database 
+      Analyze on-premises SQL server instances and database then migrate them to Azure SQL on a VM, Azure SQL Manage Instance or Azure SQL Database.
+    
+    - Web Applications 
+      Evaluate on-premises web applications and transition them to Azure App Service or Azure Kubernetes Service.
+    
+    - Virtual Dekstop 
+      Review your on-site Virtual Desktop Infrastructure (VDI) and move it to Azure Virtual Desktop.
+    
+    - Data Transfer 
+      Efficiently and affordably transfer vast data volumes to Azure using Azure Data Box products.
+
+  • Data Migration Assistant 
+    Assess SQL server databases, identifies potential migration problems, unsupported features and suggest the best path for database migration.
+
+  • Azure Database Migration Service 
+    Managed service for seamless migration om-premises database to Azure platform with minimal downtime.
+
+  • Movere 
+    SaaS platform that enhances business intelligence by accurately depicting IT environments within a day.
+
+  • Web App Migration Assistant 
+    Standalone tools to assess on-premises website for migration to Azure App Service.
+
+  • Azure Data Box 
+    Move large amounts of offline data to Azure.
+    Azure Data Box lets you send terabytes of data into and out of Azure in a quick, inexpensive and reliable way.
+    It is designed to help customer with slow or limited internet connectivity to move large volumes of data to cloud.
+    Each storage device has a maximum storage capacity of 80 TB and its transported to your datacenter through a regional carrier.
+
+    Here's how Azure Data Box works:
+    1. Customer order a Data Box from Azure portal.
+    2. When Data Box arrives, customer connect it to their network and configured it using Azure portal.
+    3. Customer copy data to Data Box using standard file transfer protocols like SMB or NFS
+    4. Once the data transfer is complete, customer ship Data Box to Azure 
+    5. Azure copies the data from Data Box to customer's Azure storage account

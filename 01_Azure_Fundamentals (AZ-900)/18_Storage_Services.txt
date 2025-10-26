@@ -1,0 +1,32 @@
+### STORAGE SERVICES ###
+
+• Azure Blob Storage 
+  Object Serverless Storage.
+  Store very large files and large amounts of unstructured files.
+  Pay for what you store, unlimitied storage, no-resizing volumes and filesystem protocols.
+  Also support for big data analytics through data lake storage gen2.
+
+• Azure Disk Storage 
+  Block-level storage.
+  Choose SSD or HDD, encryption by default, attach volume to VM.
+
+• Azure File Storage 
+  A shared volume that you can access and manage like a file server.
+  e.g: SMB
+
+• Azure Queue Storage 
+  Messaging queue.
+  A message store for queuing and reliably delivering messages between applications.
+
+• Azure Table Storage 
+  Wide-column NoSQL Database.
+  A NoSQL store that hosts unstructured data independent of any schema.
+
+• Azure Data Box / Azure Databox Heavy 
+  A rugged briefcase computer and storage designed to move terabytes or petabytes of data.
+
+• Azure Archive Storage 
+  Long term cold storage when you need to hold onto files for years on the cheapest storage options.
+
+• Azure Data Lake Storage 
+  A centralized repository that allows you to store all your structured and unstructured data at any scale.

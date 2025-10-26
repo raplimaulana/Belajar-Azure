@@ -1,0 +1,8 @@
+### AZURE FIREWALL ###
+
+Azure Firewall is managed, cloud based network security service that protects your Azure VNet resources.
+It is fully statefull Firewall as a Services (FWaaS) with built-in high availability and unrestricted cloud scalability.
+You can centrally create, enforce, log application and network connectivity policies across subscription and virtual networks.
+
+Azure Firewall use a static public IP address for your VNet resources allowing outside firewalls to identify traffic originating from your virtual network.
+The service integrated with Azure Monitor for logging and analytics.

@@ -1,0 +1,17 @@
+### AZURE KEY VAULT ###
+
+Azure Key Vault helps you safeguard cryptographic keys and other secret used by cloud apps and services.
+• Secret Management 
+  Store and tightly controll acceess token, password, certificate, API key and other secret.
+
+• Key Management 
+  Create and control encryption key used to encrypt your data.
+
+• Certificate Management 
+  Easily provision, manage, deploy public and private SSL certificates for use with Azure and internal connected resources.
+
+• Hardware Security Module 
+  Secret and key can be protected either by software or FIPS 140-2 Level 2 validated HSM.
+  HSM is Hardware Security Module, it's a piece of hardware designed to store encryption keys.
+  - HSM multi-tenant (FIPS 140-2 Compliant)
+  - HSM single-tenant (FIPS 140-3 Compliant)

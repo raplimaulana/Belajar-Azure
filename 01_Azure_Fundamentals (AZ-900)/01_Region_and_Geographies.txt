@@ -1,0 +1,46 @@
+### REGION AND GEOGRAPHIES ###
+
+Region is a grouping of multiple datacenters (Availability Zones).
+Azure has 58 regions available across 140 countries. 
+Geography is discreet market of two or more regions that preserves daa residency and compliance boundaries.
+
+##Paired Regions 
+Each region paired with another region 300 miles away.
+Only one region is updated at a time to ensure no outages.
+Some Azure services rely on paired regions for disaster recovery.
+e.g. Azure Geo-redundant Storage (GRS) replicates data to a secondary region automatically, ensuring that data is durable even in event that primary region isn't recoverable.
+
+##Region Types and Service Availability
+Not all Azure cloud services are available on every region.
+• Recommended region 
+  A region that provide broadest range of service capabilities and is designed to support availability zones nows or in the future.
+
+• Alternate (other) region 
+  A region that extend Azure's footprint within a data residency boundary where a recommended region also exist (not design support availability zones).
+  These region are label as "Other" in Azure portal.
+
+General Ability (GA) is when a serrvice is considered ready to be used publicly by everyone.
+
+Azure cloud services are grouped into three categories.
+Their category determines when cloud services become avalable:
+- Foundational 
+  When GA immediately or in 12 months in recommended region and alternate region.
+
+- Mainstream 
+  When GA immediately or in 12 months in recommended region.
+  May become available in alternate region based on customer demand.
+
+- Specialized 
+  Available in recommended region or alternate region based on customer demand.
+
+##Special Regions 
+Azure has specialized regions to meet compliance or legal reasons.
+- US
+  Three Azure government secret locations undisclosed 
+  e.g. US DoD Central, US GoV Virginia, US GoV lowa 
+
+- China
+  Available through a unique partnership between microsoft and 21Vianet.
+  Microsoft does not directly maintain the datacenters.
+  e.g. China East, China North
+

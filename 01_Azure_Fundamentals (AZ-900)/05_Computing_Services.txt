@@ -1,0 +1,25 @@
+### COMPUTING SERVICES ###
+
+• Azure Virtual Machines 
+  Windows or linux VM, the most common type of compute.
+  You choose your OS, RAM, CPU and storage.
+  You share hardware with other customer.
+
+• Azure Container Instances 
+  Docker as a Service that run containerized apps on Azure without provisioning server or VM.
+
+• Azure Kubernetes Service (AKS)
+  Kubernetes as a service, easy to deploy, manage and scale containerized applications.
+
+• Azure Service Fabric 
+  Tier-1 enterprise containers as e service.
+  Distributed system platform, run in Azure on-premises.
+  Easy to package, deploy and manage scalable and reliable microservices.
+
+• Azure Functions
+  Event-driven, serverless compute (function) that run code without provisioning or managing server.
+  You pay only for compute time you consume.
+
+• Azure Batch 
+  Plans, schedules and executes your batch computer workloads across running 100+ jobs in parallel.
+  Use spot VM to save money (previously used low-priority VM to save on compute).

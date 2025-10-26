@@ -1,0 +1,38 @@
+### AZURE FUNCTIONS ###
+
+Azure Functions Run small amount of code known as serverless fucntion in your favorite language such as C#, Java, Javascript, Python and Powershell.
+
+##Create Azure Functions 
+1. Create Function App
+   Function App > Add > 
+
+   Subscription               : Free Trial 
+   Resource group             : example
+   Instance details 
+   Function app name          : example-app.azurewebsites.net
+   Publish                    : Code 
+   Runtime stack              : Node.js 
+   Version                    : 12 
+   Region                     : East US 
+   Storage 
+   Storage account            : (new) storageaccountexample1453
+   Operating System           : Linux 
+   Plan type                  : Consumption (Serverless)
+
+2. Create Function
+   Function App > Your Function App > Add > 
+
+   Templates           : HTTP trigger 
+   Details 
+   New Function        : HTTPTrigger1
+   Authorization level : function 
+   
+3. Test your Function 
+   Function App > Your Function App > Your Function > Code + Test > Copy your code > 
+
+   Input 
+   HTTP method           : POST 
+   Key                   : master (Host key)
+   Output 
+   HTTP response code    : 200 OK 
+   HTTP response content : Hello World

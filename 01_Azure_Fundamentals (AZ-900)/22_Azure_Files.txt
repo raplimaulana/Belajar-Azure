@@ -1,0 +1,11 @@
+### AZURE FILES ###
+
+Azure Files is a fully managed file share in the cloud.
+A file share is a centralized server for storage that allows multiple connections.
+It like having one big shared drive that everyone (VM) can work at the same time.
+
+To connect to file share, a network protocol is used:
+- Network File System (NFS)
+- Server Message  Block (SMB)
+
+When a connection is established, file share's filesystem will be accessible in spesific directory within your own directory tree, knowing as mounting.

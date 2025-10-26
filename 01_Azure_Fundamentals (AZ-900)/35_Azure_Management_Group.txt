@@ -1,0 +1,5 @@
+### AZURE MANAGEMENT GROUP ###
+
+Azure Management Group manage multiple subscription (accounts) into a hierarchal structure.
+Each directory is given a single top-level management group called "Root management group".
+All subscription within a management group automatically inherit conditions applied to management group.

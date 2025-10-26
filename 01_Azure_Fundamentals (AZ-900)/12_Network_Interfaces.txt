@@ -1,0 +1,14 @@
+### NETWORK INTERFACES ###
+
+What is Network Interfaces?
+Software or hardware interface between two pieces of equipment or protocol layers in computer network.
+
+What is Network Interface Controller (NIC)?
+a computer hardware component that connects a computer to a computer network.
+Also known as network interface card, nework adapter, LAN adapter or physical network interface.
+NIC communicate using IP.
+
+What is Azure Network Interfaces?
+Azure Network Interfaces are attached to Azure VM instance.
+Without NIC, an Azure VM instance would have no way to communicate.
+Azure VM instance has to have an NIC and can have multiple NIC.

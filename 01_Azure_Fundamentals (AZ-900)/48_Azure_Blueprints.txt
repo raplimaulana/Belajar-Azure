@@ -1,0 +1,24 @@
+### AZURE BLUEPRINTS ###
+
+Azure Blueprints enable quick reaction of governed subscriptions.
+Compose artifacts based on common or organization-based patterns into re-usable blueprints.
+The service is design to help with environment setup.
+
+Azure Blueprints service is backed by globally distributed Azure Cosmos DB.
+Blueprint object are replicated to multiple Azure regions.
+
+Blueprints are declarative way to orchestrate deployment of various resources templates and other artifact such as:
+- Role Assignment 
+- Policy Assignment
+- Azure Resource Manager (ARM) Templates 
+- Resource Group 
+
+##ARM Templates vs Azure Blueprints 
+Nearly everything that you want to include for deployment in Azure Blueprints can be accomplished with an ARM template.
+• ARM Template 
+  - ARM template are stored either locally or in source control 
+  - There's no active connection or relationship to ARM template 
+
+• Azure Blueprints 
+  - Relationship between blueprint definition (what should be deployed) and blueprint assignment (what was deployed)
+  - Can also upgrade several subscriptions at once that are governed by same blueprint (improve tracking and auditing deployment)

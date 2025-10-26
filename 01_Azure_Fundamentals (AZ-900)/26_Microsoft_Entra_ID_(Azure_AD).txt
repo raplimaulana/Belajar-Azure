@@ -1,0 +1,65 @@
+### MICROSOFT ENTRA ID ###
+
+*old = Azure Active Directory 
+ new = Microsoft Entra ID 
+
+Microsoft Entra ID is a cloud based identity and access management service for manage userm sign in and AD-related resources.
+• External Resources 
+  - Microsoft Office 365 
+  - Azure Portal 
+  - SaaS applications 
+
+• Internal Resources 
+  - Application within your internal networking 
+  - Access to workstation on-premises 
+
+Microsoft Entra ID come in four edition:
+- Free 
+  MFA, SSO, user management, basic security and usage reports.
+
+- Premium P1 
+  Hybrid architecture, advanced group access and conditional access.
+
+- Premium P2 
+  Identity protection, identity governance.
+
+- External ID 
+  Company branding, SLA, Two-Sync between on-premises and cloud.
+
+##Microsoft Entra ID Terminology 
+• Domain 
+  An area of a network organized by a single authentication database.
+  Microsoft Entra ID Domain is a logical grouping of AD objects on a network.
+
+• Domain Controller (DC)
+  A server that authenticates user identities and authorizes their access to resources.
+
+• Domain Computer 
+  A computer that is registered with a central authentication database.
+  A Domain Computer would be an AD Object.
+
+• AD Object 
+  Basic element of Active Directory such as user, group, printer, computer, shared folder, etc.
+
+• Group Policy Object (GPO)
+  A virtual collection of policy settings.
+  It controls what AD Objects have access to.
+
+• Organization Unit (OU)
+  A subdivision within an AD into which you can place user, group, computer and other organizational units.
+
+• Directory Service 
+  A Directory Service such as Active Directory Domain Service (AD DS), provides method for storing directory data and making this data available to network users and administrator. 
+  A Directory Service runs on a Domain Controller.
+
+  - Active Directory Domain Service (AD DS)
+    In some cases you'll need setup your own Domain Controller.
+    When doing a lift-and-shift from on-premises to Microsoft Azure and migrating AD, Azure AD doesn't support some device services.
+
+    AD DS provides manage domain service such as:
+    - Domain joins 
+    - Group policies 
+    - LDAP 
+    - Kerberos / NTLM authentication
+
+    *you can use these domain service without need to deploy, manage and patch Domain Controllers in cloud    

@@ -1,0 +1,4 @@
+### AZURE STORAGE EXPLORER ###
+
+Azure Storage Explorer is a standalone app that makes it easy to work with Azure Storage data on windows, macOS and linux.
+You can create blob container, upload file, create snapshot of disk and many more.

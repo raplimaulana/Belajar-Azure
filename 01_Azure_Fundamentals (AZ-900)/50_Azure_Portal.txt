@@ -1,0 +1,8 @@
+### AZURE PORTAL ###
+
+Azure Portal is web based and unified console that provides an alternative to command-line tools.
+You can manage your Azure subscription with Azure portal.
+You can also build, manage and monitor everything from simple web apps complex cloud deployments.
+
+*portal.azure.com = stable release and production ready features 
+ preview.portal.azure.com = test preview features

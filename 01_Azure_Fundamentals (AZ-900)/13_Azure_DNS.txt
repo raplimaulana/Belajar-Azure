@@ -1,0 +1,21 @@
+### AZURE DNS ###
+
+What is Domain Name System (DNS)?
+A service that responsible for translating a service name to its IP address.
+
+What is Azure DNS?
+A hosting service for DNS domain that provides name resolution by using Microsoft Azure Infrastructure.
+
+*you can't use Azure DNS to buy a domain name 
+ you can purchase a domain in App Services or third-party provider and have azure DNS manage
+
+• Public DNS internet-facing 
+  Allows you to manage domains for internet accessible domains.
+  - Pointing your domain to your website 
+  - Setting records to prove you own the domain 
+  - Records to connect your domain to your email server 
+
+• Private DNS internal-facing 
+  Allows you to use your own custom domains instead of Azure provided domains.
+  Many Azure services are Fully Qualified Domain Name (FQDN) to identity services on networks.
+  e.g: Azure Storage Accounts FQDN (https://storageaccount.file.core.windows.net)

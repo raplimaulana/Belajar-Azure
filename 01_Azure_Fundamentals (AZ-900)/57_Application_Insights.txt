@@ -1,0 +1,22 @@
+### APPLICATION INSIGHTS ###
+
+Application Insights is an Application Performance Management (APM) service.
+It is a sub-service of Azure Monitor.
+
+What is APM?
+APM is a monitoring and management of performance and availability of software apps.
+APM strives to detect and diagnose complex application performance problems to maintain an expected level of service.
+
+To use Application Insights you need to instrument your application.
+To instrument you need to install instrument packages (SDK) or enable Application Insights using Application Insights Agents when supported.
+
+What does Application Insights Monitor?
+- Request rates, response times, dependency rates and failure rates 
+- Exceptions 
+- Page view and load performance 
+- AJAX calls 
+- User and session counts 
+- Performance counters 
+- Host diagnostics 
+- Diagnostic trace logs 
+- Custom events and metrics 

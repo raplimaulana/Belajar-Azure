@@ -1,0 +1,11 @@
+### AZURE ALERTS ###
+
+Azure Alerts notify you when issues are found with your infrastructure or application.
+They allows you to identity and address issues before user of your system notice them.
+
+Azure has three kind of alerts:
+- Metrics Alerts 
+- Log Alerts 
+- Activity Log Alert 
+
+*when an alert is triggered you can be notified anf have it take action

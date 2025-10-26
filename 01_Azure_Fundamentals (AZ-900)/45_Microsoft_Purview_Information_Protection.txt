@@ -1,0 +1,16 @@
+### MICROSOFT PURVIEW INFORMATION PROTECTION ###
+
+Microsft Purview Information Protection (MPIP) is a collection of features within Microsoft Purview (formerly Microsoft 365 Compliance) to help you discover, classify and protect aensitive information whereever it lives or travels.
+
+MPIP capabilities:
+• Known your data 
+  Understand your data landscape and identity important data across your hybrid environment.
+
+• Protect you data 
+  Apply flexible protection actions including encryption, access restrictions and visual markings.
+
+• Prevent data loss 
+  Detect risky behaviour and prevent accidental oversharing of sensitive information.
+
+• Govern your data 
+  Automatically retain, delete, store data and records in a compliant manner.

@@ -1,0 +1,19 @@
+### AZURE MONITOR ###
+
+Azure Monitor comprehensive solution for collecting, analyzing and acting on telemetry from your cloud and on-premise environments.
+You can create visual dashboard, smart alert, automated action and log monitoring.
+Many Azure services by default are already sending telemetry data to Azure Monitor.
+
+What is observability?
+Observability is ability to measure and understand how internal system work in order to answer questions regarding performance, tolerance, security and faults with a system / applications.
+To obtain observability you need to use metrics, logs and traces.
+- Metrics 
+  A number that is measured over period of time.
+  e.g: if we measured CPU usage and aggregated it over an a period of time, we could have an average CPU metrics.
+
+- Logs
+  A text file where each line contains event data about what happened at a certain time.
+
+- Traces 
+  A history of request that is travels through multiple apps/services so we can pinpoint performance or failure.
+  

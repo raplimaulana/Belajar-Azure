@@ -1,0 +1,47 @@
+### AZURE RBAC ###
+
+Azure Role Based Access Control (RBAC) help you manage who access to Azure resources, what they can do with those resources and what area they have access to.
+
+Role Assignments the way you control access to resources.
+Role Assignments is consist of these three elements:
+- Security principal 
+- Role definition 
+- Scope 
+
+Azure RBAC includes over 70 built-in roles, but there are four fundamental Azure Roles:
+- User 
+  An individual who has a profile in Azure AD.
+
+- Group 
+  A set of users created in Azure AD.
+
+- Service Principal 
+  Security identity used by applications or services to access spesific Azure resources.
+
+- Managed Identity 
+  An identity in Azure AD that is automatically managed by Azure.
+
+##Scope 
+Scope is set of resources that access for Role Assignment applies to.
+Scope access control at Management Group, Subscription or Resource Group level.
+
+##Role Definition 
+A Role Definition is a collection of permissions.
+A Role Definition list operation that can be performed such as read, write and delete.
+Roles can be high-level, like owner or specific like VM reader.
+
+Azure has built-in roles and you can define custom role:
+- Owner 
+  - Read 
+  - Grant 
+  - Create, Update, Delete
+
+- Contributor 
+  - Read 
+  - Create, Update, Delete
+
+- Reader 
+  - Read 
+
+- User Access Administrator
+  - Grant 

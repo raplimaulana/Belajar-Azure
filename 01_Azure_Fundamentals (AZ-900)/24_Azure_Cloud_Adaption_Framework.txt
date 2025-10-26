@@ -1,0 +1,33 @@
+### AZURE CLOUD ADOPTION FRAMEWORK ###
+
+Cloud adaption framework is a whitepaper that is s step-by-step process to help organizations plan and migrate their workloads to Azure.
+1. Define Strategy 
+   - Understand motivation 
+   - Business outcomes 
+   - Business justification 
+   - First adoption project 
+
+2. Plan 
+   - Rationalize digital estate 
+   - Initial organization alignment 
+   - Skills readiness plan 
+   - Cloud adoption plan 
+
+3. Ready 
+   - Azure readiness guide 
+   - First landing zone 
+   - Expand blueprint 
+   - Best practice validation 
+
+4. Adopt 
+   - Migrate 
+     - First workload migration 
+     - Expanded scenario 
+     - Best practice validation 
+     - Process improvement 
+    
+  - Innovate 
+    - Innovate guide 
+    - Expanded scenarios 
+    - Best practice validation
+    - Process improvements

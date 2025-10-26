@@ -1,0 +1,111 @@
+### AZURE RESOURCE MANAGER ###
+
+Azure Resource Manager (ARM) is a service that allows you to manage Azure resources.
+ARM is a collection of services in Azure Portal, SO YOU CAN'T SIMPLY TYPE in "Azure Resouce Manager".
+
+It is a management layer that allows you to:
+- Create, update, delete resources 
+- Apply management features e.g. Access Contols, Locks, Tags, etc 
+- Writing Infrastructure as Code (IaC) via json templates
+
+Spesific features we are going to look at that make up ARM layer are following:
+- Subscription 
+- Management Group 
+- Resource Group 
+- Resource Provider 
+- Resource Locks 
+- Azure Blueprints 
+- Resource Tags 
+- Acess Control (IAM)
+- RBAC 
+- Azure Policies 
+- ARM Templates 
+
+##ARM Template 
+ARM templates are JSON files that define Azure resources you want to provision and Azure services you want to configure.
+
+With ARM templates you can:
+- ARM templates are declarative (you get exactly what you define)
+- Stand up, tear down or share entire architectures in minutes 
+- Reduce configuration mistake 
+- Know exactly what you have defined for a stack to estabslish an architecture baseline for compliance
+- Modularity 
+  Break up your architecture in multiple files and reuse them.
+- Extensibility 
+  Add PowerShell and Bash scripts to your templates.
+- Testing 
+  You can use ARM templates tool kit (arm-ttk).
+- Preview changes 
+  Before you create infrastructure via template, see what it will create.
+- Built-in validation
+  Will only deploy your template if it passes.
+- Tracked Deployments 
+  Keep track of changes to architecture over time.
+- Policy as Code 
+  Apply Azure policies to ensure you remain compliant.
+- Microsoft Blueprints 
+  Establish relationship between resource and the template.
+- CI/CD integration 
+- Exportable code 
+  Exporting current state of resource group and resources.
+- Authoring tools 
+  Visual Studio Code has advanced features for authoring ARM templates.
+
+##Create ARM template 1
+Deploy a custom template > Select a template > Create a Linux Virtual Machine > 
+
+Project details 
+Subscription    : Free Trial 
+Resource group  : example 
+...
+
+##Create ARM template 2
+1. Create ARM template 
+   Deploy a custom template > Select a template > Create a Linux Virtual Machine > Edit template > Template > Edit via JSON file > 
+
+   {
+     "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+     "contentVersion": "1.0.0.0",
+     "parameters": {
+       "storageAccountName": {
+         "type": "string",
+         "metadata": {
+           "description": "Name of the storage account"
+         }
+       }
+     },
+     "variables": {
+       "location": "East US"
+     },
+     "resources": [
+       {
+         "type": "Microsoft.Storage/storageAccounts",
+         "apiVersion": "2023-01-01",
+         "name": "[parameters('storageAccountName')]",
+         "location": "[variables('location')]",
+         "sku": {
+           "name": "Standard_LRS"
+         },
+         "kind": "StorageV2"
+       }
+     ],
+     "outputs": {
+       "storageId": {
+         "type": "string",
+         "value": "[resourceId('Microsoft.Storage/storageAccounts', parameters('storageAccountName'))]"
+       }
+     }
+   }
+
+2. Save template 
+   ... > Template > Add to library > 
+
+   *if appear "the template body has been populated with imported content, but some additinal fields must be provided", fill with this
+
+   Name            : my-resource-group
+   Subscription    : Azure subscription 1 
+   Resource group  : my-arm-rg 
+   Location        : East US 
+
+3. See your template 
+   Template specs > Your templates 
